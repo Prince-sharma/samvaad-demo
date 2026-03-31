@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', -apple-system, sans-serif; background: #f5f5f5; color: #111827; font-size: 13px; }
+:root { --primary: #E05C3A; --primary-hover: #C94E30; --sidebar-bg: #111827; --border: #E5E7EB; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 2px; }
+@keyframes pulse-ring { 0%{box-shadow:0 0 0 0 rgba(224,92,58,.5)} 70%{box-shadow:0 0 0 8px rgba(224,92,58,0)} 100%{box-shadow:0 0 0 0 rgba(224,92,58,0)} }
+@keyframes fadeIn { from{opacity:0;transform:translateY(4px)} to{opacity:1;transform:translateY(0)} }
+@keyframes slideInRight { from{transform:translateX(30px);opacity:0} to{transform:translateX(0);opacity:1} }
+@keyframes slideInUp { from{transform:translateY(16px);opacity:0} to{transform:translateY(0);opacity:1} }
+.animate-fade-in { animation: fadeIn 0.25s ease-out; }
+.animate-slide-right { animation: slideInRight 0.3s ease-out; }
+.animate-slide-up { animation: slideInUp 0.25s ease-out; }
+.pulse-guide { animation: pulse-ring 1.8s infinite; }
+.bot-turn { cursor: pointer; border-radius: 8px; transition: background 0.15s; }
+.bot-turn:hover:not(.selected) { background: #FFF7F5; outline: 1px dashed rgba(224,92,58,.4); }
+.bot-turn.selected { background: #FFF3EE; outline: 2px solid #E05C3A; }
